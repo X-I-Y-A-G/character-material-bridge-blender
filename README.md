@@ -43,7 +43,7 @@
 | 资源项 | 适用环境 / 说明 | 获取方式 |
 | :--- | :--- | :---: |
 | **🔌 角色材质桥插件 `v0.6.14`（User 版）** | 要求 **Blender 5.3.0 及以上正式版**<br />实测环境：Windows / Blender `5.3.0` (`02f0899d78e3`) | [**⬇️ 下载插件 ZIP**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.14/character_material_bridge_user-0.6.14.zip) |
-| **🎨 全角色材质预设包（Google Drive）** | 42 位终末地角色材质包合集（独立网盘分发，不占仓库体积） | [**☁️ 前往 Google Drive 下载**](https://drive.google.com/file/d/1oEqNNNzkazNT1sVfViAbgtPu9LBEBT-d/view?usp=sharing) |
+| **🎨 全角色材质预设包（Google Drive）** | 42 位终末地角色材质包合集（独立网盘分发，不占仓库体积） | [**☁️ 前往 Google Drive 下载**](https://drive.google.com/file/d/1XCqh-XogO_bpmCmxSZRwBjyyL_ZKvsfm/view?usp=sharing) |
 | **🔐 安装包校验文件 `SHA256SUMS.txt`** | 核对 `v0.6.14` 插件安装包完整性 | [**📄 查看 SHA256**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.14/SHA256SUMS.txt) |
 
 > [!IMPORTANT]

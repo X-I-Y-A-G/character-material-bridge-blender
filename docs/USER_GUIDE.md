@@ -1,6 +1,6 @@
 # Character Material Bridge `v0.6.14` · 完整用户操作手册
 
-> 返回项目主页：[README.md](../README.md) · 下载插件：[Releases v0.6.14](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.14) · 下载材质包：[Google Drive 网盘](https://drive.google.com/file/d/1oEqNNNzkazNT1sVfViAbgtPu9LBEBT-d/view?usp=sharing)
+> 返回项目主页：[README.md](../README.md) · 下载插件：[Releases v0.6.14](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.14) · 下载材质包：[Google Drive 网盘](https://drive.google.com/file/d/1XCqh-XogO_bpmCmxSZRwBjyyL_ZKvsfm/view?usp=sharing)
 
 ---
 
