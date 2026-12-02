@@ -1,6 +1,6 @@
-# Character Material Bridge `v0.6.14` · 完整用户操作手册
+# Character Material Bridge `v0.6.15` · 完整用户操作手册
 
-> 返回项目主页：[README.md](../README.md) · 下载插件：[Releases v0.6.14](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.14) · 下载材质包：[Google Drive 网盘](https://drive.google.com/file/d/1XCqh-XogO_bpmCmxSZRwBjyyL_ZKvsfm/view?usp=sharing)
+> 返回项目主页：[README.md](../README.md) · 下载插件：[Releases v0.6.15](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.15) · 下载材质包：[Google Drive 网盘](https://drive.google.com/file/d/1XCqh-XogO_bpmCmxSZRwBjyyL_ZKvsfm/view?usp=sharing)
 
 ---
 
@@ -8,9 +8,12 @@
 
 - **Blender 版本**：要求 **Blender 5.3.0 或更高正式版**（当前实测环境：Windows / Blender `5.3.0`，`02f0899d78e3`）。
 - **安装步骤**：
-  1. 从 [Releases](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.14) 下载 **`character_material_bridge_user-0.6.14.zip`**。
+  1. 从 [Releases](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.15) 下载 **`character_material_bridge_user-0.6.15.zip`**。
   2. 打开 Blender → `编辑 → 偏好设置 → 插件 → 从磁盘安装`，选择该 ZIP 文件并勾选启用 **Character Material Bridge User / 角色材质桥（用户版）**。
   3. 升级旧版本前请先保存工程；安装或升级完成后请**完整重启 Blender**。
+- **在线检查更新（v0.6.15+）**：
+  - 打开 Blender → `编辑 → 偏好设置 → 插件`，展开 **角色材质桥（用户版）** 面板，在 **「插件更新」** 栏点击 **「检查更新」**，插件会在后台自动查询 GitHub 最新 Release（自动兼容 API 限流回退，不卡顿界面）。
+  - 检测到新版本后，点击 **「下载并安装更新」** 即可自动完成下载、`SHA256SUMS.txt` 完整性校验、Blender 版本兼容检查与覆盖安装；安装完成后请保存当前工程并重启 Blender 生效。也可以随时点击 **「打开发布页」** 查看详细更新说明。
 - **插件入口**：3D 视图 → 按 `N` 打开右侧栏 → **`材质移植`**。
 
 ---
@@ -76,7 +79,8 @@
 
 ## 5. 常见旧工程修复速查
 
+- **视频渲染时眉眼/睫毛分离（0.6.15+）**：开启「眉眼透发」连续输出动画视频（`Ctrl+F12`）时，若之前出现眼皮闭合但睫毛/眉毛仍睁开分离的现象，升级安装 `v0.6.15` 并重启 Blender 即可自动修复，**旧工程无需回退或重新赋予材质**（兼容 F-Curve、NLA 轨道与动态模糊）。
 - **陈千语颈部/耳后/腰腹法线与绕序修复（0.6.12+）**：先在旧工程点击回退，替换角色库中的 `陈千语/陈千语.blend` 为新版，再重新一键赋予材质。
-- **艾尔黛拉毛绒呈光滑硬边 / 贴图色彩空间修正（0.6.7–0.6.8+）**：升级到 `v0.6.14` 并重启 Blender 后，选中角色回退再重新一键赋予材质即可自动修复（无需重下材质包或改贴图）。
-- **PMX 放大导入（如 `1.0` vs `0.08`）导致旧工程毛绒过短（0.6.6+）**：升级到 `v0.6.14` 后回退并重新一键赋予材质，毛绒位移会按模型比例自动换算。
+- **艾尔黛拉毛绒呈光滑硬边 / 贴图色彩空间修正（0.6.7–0.6.8+）**：升级到 `v0.6.15` 并重启 Blender 后，选中角色回退再重新一键赋予材质即可自动修复（无需重下材质包或改贴图）。
+- **PMX 放大导入（如 `1.0` vs `0.08`）导致旧工程毛绒过短（0.6.6+）**：升级到 `v0.6.15` 后回退并重新一键赋予材质，毛绒位移会按模型比例自动换算。
 - **网格形变/拓扑编辑说明**：同一 PMX 的等比正缩放与平移可直接复用包内校正数据；若手动修改过局部拓扑或形状，插件会按目标网格自动重建切线与描边法线（详细记录见工程内生成的 `CMB_Report.json`）。

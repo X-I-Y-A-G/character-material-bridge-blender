@@ -12,8 +12,8 @@
 维护者：**新杨XIYAG**
 
 <p>
-  <a href="https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.14">
-    <img src="https://img.shields.io/badge/RELEASE-v0.6.14-F7EE00?style=for-the-badge&labelColor=121418" alt="Release v0.6.14" />
+  <a href="https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/tag/v0.6.15">
+    <img src="https://img.shields.io/badge/RELEASE-v0.6.15-F7EE00?style=for-the-badge&labelColor=121418" alt="Release v0.6.15" />
   </a>
   <img src="https://img.shields.io/badge/BLENDER-5.3.0%2B-EA7600?style=for-the-badge&labelColor=121418" alt="Blender 5.3.0+" />
   <img src="https://img.shields.io/badge/EDITION-USER%20ONLY-1F2937?style=for-the-badge&labelColor=121418" alt="User Edition Only" />
@@ -42,14 +42,14 @@
 
 | 资源项 | 适用环境 / 说明 | 获取方式 |
 | :--- | :--- | :---: |
-| **🔌 角色材质桥插件 `v0.6.14`（User 版）** | 要求 **Blender 5.3.0 及以上正式版**<br />实测环境：Windows / Blender `5.3.0` (`02f0899d78e3`) | [**⬇️ 下载插件 ZIP**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.14/character_material_bridge_user-0.6.14.zip) |
+| **🔌 角色材质桥插件 `v0.6.15`（User 版）** | 要求 **Blender 5.3.0 及以上正式版**<br />实测环境：Windows / Blender `5.3.0` (`02f0899d78e3`) | [**⬇️ 下载插件 ZIP**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.15/character_material_bridge_user-0.6.15.zip) |
 | **🎨 全角色材质预设包（Google Drive）** | 42 位终末地角色材质包合集（独立网盘分发，不占仓库体积） | [**☁️ 前往 Google Drive 下载**](https://drive.google.com/file/d/1XCqh-XogO_bpmCmxSZRwBjyyL_ZKvsfm/view?usp=sharing) |
-| **🔐 安装包校验文件 `SHA256SUMS.txt`** | 核对 `v0.6.14` 插件安装包完整性 | [**📄 查看 SHA256**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.14/SHA256SUMS.txt) |
+| **🔐 安装包校验文件 `SHA256SUMS.txt`** | 核对 `v0.6.15` 插件安装包完整性 | [**📄 查看 SHA256**](https://github.com/X-I-Y-A-G/character-material-bridge-blender/releases/download/v0.6.15/SHA256SUMS.txt) |
 
 > [!IMPORTANT]
-> - **请务必下载上方的 `character_material_bridge_user-0.6.14.zip` 安装**，不要下载 GitHub Release 页面底部自动生成的 `Source code (zip)`。
+> - **请务必下载上方的 `character_material_bridge_user-0.6.15.zip` 安装**，不要下载 GitHub Release 页面底部自动生成的 `Source code (zip)`。
 > - **配套 MMD 模型**：请打开材质包文件夹内附带的 `README.md`，前往模之屋获取作者 **「茶叶味香皂」** 配布的对应原版 PMX 模型。
-> - **版本升级提醒**：从旧版本升级插件前请先保存工程；安装新版后请**完整重启 Blender** 以释放旧版缓存模块。
+> - **在线检查更新与重启提醒**：安装 `v0.6.15` 及以上版本后，可直接在 Blender 的 `编辑 → 偏好设置 → 插件 → 角色材质桥（用户版）` 中点击 **「检查更新」** 自动检测并一键安装 GitHub 最新版；每次升级前请先保存工程，安装完成后**完整重启 Blender** 即可生效。
 
 <details>
 <summary>🕰️ <strong>仍在使用 Blender 5.2？展开下载历史稳定版 v0.5.26（User 版）</strong></summary>
@@ -67,7 +67,7 @@
 
 | 步骤 | 操作路径 | 说明 |
 | :---: | :--- | :--- |
-| **01** | **安装并启用插件** | 在 Blender 5.3+ 打开 `编辑 → 偏好设置 → 插件 → 从磁盘安装`，选择下载好的 `character_material_bridge_user-0.6.14.zip` 并勾选启用，随后重启 Blender。 |
+| **01** | **安装并启用插件** | 在 Blender 5.3+ 打开 `编辑 → 偏好设置 → 插件 → 从磁盘安装`，选择下载好的 `character_material_bridge_user-0.6.15.zip` 并勾选启用，随后重启 Blender（后续可在插件偏好设置内一键「检查更新」）。 |
 | **02** | **导入原版 PMX 与选择材质库** | 用 `mmd_tools` 导入角色原版 PMX 模型；在 3D 视图按 `N` 打开右侧栏 **`材质移植`**，点击 **`选择角色材质包文件夹`** 指定解压后的角色材质库目录。 |
 | **03** | **一键自动赋予角色材质** | 点击 **`一键自动赋予角色材质`**（选中特定角色则仅处理该角色，未选则自动识别视图层中所有待移植 MMD），完成后即可直接导入 VMD/VPD 动作或调节外观参数。 |
 
@@ -134,7 +134,17 @@
 ## 🔧 常见问题与旧工程升级
 
 <details>
-<summary><strong>1. 陈千语颈部 / 耳后 / 腰腹贴图接缝或法线异常怎么更新？</strong></summary>
+<summary><strong>1. 渲染输出视频时，眼睛已经闭上了但眉毛/睫毛还睁开分离怎么办？</strong></summary>
+
+<br />
+
+`v0.6.15` 已修复开启「眉眼透发」连续输出视频（`Ctrl+F12` 动画渲染）时，因渲染帧几何重算导致 `睫眉`/`目` 形态键未同步刷新的问题（同时兼容普通 F-Curve、NLA 轨道与动态模糊渲染）：
+- 升级安装 `v0.6.15` 并**完整重启 Blender** 后，**所有已有旧工程无需回退或重新赋予材质**，直接重新渲染动画即可恢复同步。
+
+</details>
+
+<details>
+<summary><strong>2. 陈千语颈部 / 耳后 / 腰腹贴图接缝或法线异常怎么更新？</strong></summary>
 
 <br />
 
@@ -146,20 +156,20 @@
 </details>
 
 <details>
-<summary><strong>2. 旧工程里艾尔黛拉毛绒呈光滑硬边，或放大导入后毛绒过短？</strong></summary>
+<summary><strong>3. 旧工程里艾尔黛拉毛绒呈光滑硬边，或放大导入后毛绒过短？</strong></summary>
 
 <br />
 
-安装并启用 `v0.6.14` 后重启 Blender：选中对应角色，先点击 **「回退到未应用材质的原角色」**，再点击 **「一键自动赋予角色材质」**。现有角色包与原 PMX 模型均无需重新下载。
+安装并启用 `v0.6.15` 后重启 Blender：选中对应角色，先点击 **「回退到未应用材质的原角色」**，再点击 **「一键自动赋予角色材质」**。现有角色包与原 PMX 模型均无需重新下载。
 
 </details>
 
 <details>
-<summary><strong>3. 在 Blender 5.2 中尝试安装 v0.6.14 时提示版本不符？</strong></summary>
+<summary><strong>4. 在 Blender 5.2 中尝试安装 v0.6.15 时提示版本不符？</strong></summary>
 
 <br />
 
-`v0.6.14` 依赖 Blender 5.3 原生节点与 EEVEE 灯光链路，会在注册前主动拦截低于 `5.3.0` 的版本。请升级至 **Blender 5.3.0 及以上正式版**，或在上方「下载资源」折叠栏中下载面向 Blender 5.2 的历史稳定版 `v0.5.26`。
+`v0.6.15` 依赖 Blender 5.3 原生节点与 EEVEE 灯光链路，会在注册前主动拦截低于 `5.3.0` 的版本。请升级至 **Blender 5.3.0 及以上正式版**，或在上方「下载资源」折叠栏中下载面向 Blender 5.2 的历史稳定版 `v0.5.26`。
 
 </details>
 
